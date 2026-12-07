@@ -8,7 +8,7 @@ import { contentFilePath } from '@/lib/content/paths'
 import { withMdxEvaluateCache } from '@/lib/mdx/evaluate-cached'
 import { rehypeTableWrapper } from '@/lib/mdx/rehype-table-wrapper'
 import { rehypeCodeBlock } from '@/lib/mdx/remark-codeblock'
-import { getHighlighter, SHIKI_THEME } from '@/lib/mdx/shiki'
+import { getHighlighter, HIGHLIGHT_THEME } from '@/lib/mdx/highlighter'
 
 interface MdxRendererProps {
   readonly filePath: string
@@ -37,7 +37,7 @@ async function evaluateMdx(content: string): Promise<ComponentType> {
         rehypeCodeBlock,
         {
           highlighter,
-          theme: SHIKI_THEME,
+          theme: HIGHLIGHT_THEME,
         },
       ],
       rehypeTableWrapper,

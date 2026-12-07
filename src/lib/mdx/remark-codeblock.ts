@@ -1,8 +1,7 @@
-import type { HighlighterCore } from '@shikijs/core'
-import type { ThemedToken } from '@shikijs/types'
+import type { RegisteredHighlighter, ThemedToken } from '@pierre/highlights/core'
 
 interface RehypeCodeBlockOptions {
-  readonly highlighter: HighlighterCore
+  readonly highlighter: RegisteredHighlighter
   readonly theme: string
 }
 
@@ -83,7 +82,7 @@ export function rehypeCodeBlock({ highlighter, theme }: RehypeCodeBlockOptions) 
 
               node.properties = {
                 ...node.properties,
-                className: ['shiki', `language-${lang}`],
+                className: ['highlights', `language-${lang}`],
               }
 
               const children: HastNode[] = []

@@ -239,13 +239,13 @@ code {
   border-radius: 0 !important;
 }
 
-.prose .shiki,
-.prose .shiki code {
+.prose .highlights,
+.prose .highlights code {
   background: theme('colors.gray.900') !important;
   color: #c9d1d9 !important;
 }
 
-.prose .shiki {
+.prose .highlights {
   padding: 1rem !important;
   border-radius: 6px !important;
   overflow-x: auto !important;
