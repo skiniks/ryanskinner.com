@@ -26,7 +26,7 @@
     "@shikijs/langs": "^4.6.1",
     "@shikijs/themes": "^4.6.1",
     "@shikijs/types": "^4.6.1",
-    "rari": "^0.18.0",
+    "rari": "^0.18.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remark-gfm": "^4.0.1"
