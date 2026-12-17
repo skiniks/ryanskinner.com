@@ -5,7 +5,7 @@ export const siteName = 'Ryan Skinner'
 export const siteHomeTitle = `${siteName} - Software Engineer & Creator of rari`
 
 export const siteDescription
-  = 'Software engineer specializing in high-performance web applications. Expert in React and modern server-side technologies, focused on creating exceptional developer experiences and pushing the boundaries of the modern web.'
+  = 'Software engineer who likes hard performance problems and tools that are nice to use. Creator of rari, a fast React framework with its own Rust runtime.'
 
 export const siteTagline
   = 'Writing about software engineering, web performance, and building things.'

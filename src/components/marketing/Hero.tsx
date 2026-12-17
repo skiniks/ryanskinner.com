@@ -20,12 +20,11 @@ export default function Hero() {
           Let's build a better internet together.
         </h1>
         <h2 className="mt-6 max-w-5xl mx-auto font-mono text-xl leading-8 sm:text-2xl sm:leading-8 lg:text-2xl text-balance">
-          I'm a creative software engineer passionate about exceptional design,
-          enhancing the developer experience, and pushing the boundaries of the
-          modern web. I'm currently building
+          I'm a software engineer who likes hard performance problems
+          and tools that are nice to use. I'm currently building
           {' '}
           <a href={rariUrl} target="_blank" rel="noopener noreferrer" className={linkStyle.underline}>rari</a>
-          , a React Server Components framework powered by a Rust runtime that delivers 62x higher throughput and 15x faster response times than Next.js.
+          , a fast React Server Components framework with its own Rust runtime. It's what this site runs on.
         </h2>
       </div>
     </div>
